@@ -1,0 +1,17 @@
+{
+  "model": "distilbert-base-uncased",
+  "dataset": "SST-2 (GLUE)",
+  "epochs": 3,
+  "final_metrics": {
+    "training_loss": 0.0989,
+    "validation_loss": 0.2478,
+    "validation_accuracy": 0.9037,
+    "validation_f1": 0.9041
+  },
+  "baseline": {
+    "model": "TF-IDF + Logistic Regression",
+    "accuracy": 0.7982,
+    "f1": 0.8044
+  },
+  "improvement_over_baseline_pct_points": 10.55
+}
